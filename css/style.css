@@ -95,23 +95,6 @@ body{
     width: 90%;
     border-radius: 15px;
 }
-@media (max-width: 768px) {
-
-    .introduction {
-        flex-direction: column;
-        align-items: center;
-        text-align: center;
-        padding: 30px 20px;
-    }
-
-    .introduction img {
-        width: 180px;
-        height: 180px;
-        object-fit: cover;
-        border-radius: 50%;
-    }
-
-}
 
 .intro content{
     text-align: center;
@@ -232,27 +215,7 @@ hr {
     height: 180px;
     border-radius: 10px;
 }
-@media (max-width: 768px) {
 
-    .skills {
-        padding: 25px 15px;
-        gap: 25px;
-    }
-
-    .skills-card {
-        width: 80%;
-    }
-
-    .skills h2 {
-        font-size: 27px;
-    }
-
-    .skills-card img {
-        width: 100%;
-        height: 160px;
-    }
-
-}
 .projects{
     background-color:  #1F2937;
     margin-top: 70px;
@@ -487,4 +450,73 @@ hr {
     flex-direction: column;
     justify-content: center;
   }
+}
+@media (max-width: 768px) {
+
+    .introduction {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 30px 20px;
+    }
+
+    .introduction img {
+        width: 180px;
+        height: 180px;
+        object-fit: cover;
+        border-radius: 50%;
+    }
+    .intro-content h1 {
+        font-size: 30px;
+    }
+
+    .intro-content h2 {
+        font-size: 24px;
+    }
+}
+@media (max-width: 768px) {
+
+    .about-container {
+        flex-direction: column;
+        gap: 25px;
+        padding: 30px 20px;
+    }
+
+    .about-image {
+        width: 100%;
+        max-width: 260px;
+    }
+
+    .about-image img {
+        width: 100%;
+        height: auto;
+        display: block;
+    }
+
+    .ab-content {
+        width: 100%;
+        text-align: center;
+    }
+
+}
+@media (max-width: 768px) {
+
+    .skills {
+        padding: 25px 15px;
+        gap: 25px;
+    }
+
+    .skills-card {
+        width: 80%;
+    }
+
+    .skills h2 {
+        font-size: 27px;
+    }
+
+    .skills-card img {
+        width: 100%;
+        height: 160px;
+    }
+
 }
